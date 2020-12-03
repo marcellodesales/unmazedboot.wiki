@@ -36,7 +36,9 @@ java.base,java.desktop,java.logging,java.management,java.naming,java.sql,java.xm
 * TODO: Find a solution for https://stackoverflow.com/questions/64066952/jdeps-module-not-found-exception-when-listing-dependancies
 
 ```console
-$ jdeps --list-deps --ignore-missing-deps --recursive --compile-time  --add-modules=ALL-MODULE-PATH -recursive --class-path 'build/libs/dependencies/*' --ignore-missing-deps build/libs/dependencies/tomcat-embed-websocket-9.0.39.jar
+$ jdeps --list-deps --ignore-missing-deps --recursive --compile-time  \
+        --add-modules=ALL-MODULE-PATH -recursive --class-path 'build/libs/dependencies/*' \
+        --ignore-missing-deps build/libs/dependencies/tomcat-embed-websocket-9.0.39.jar
 Exception in thread "main" java.lang.module.FindException: Module org.apache.tomcat.embed.core not found, required by org.apache.tomcat.embed.websocket
 	at java.base/java.lang.module.Resolver.findFail(Resolver.java:894)
 	at java.base/java.lang.module.Resolver.resolve(Resolver.java:191)
